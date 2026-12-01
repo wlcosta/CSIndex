@@ -61,7 +61,7 @@ Anderson Chaves Carniel,UFSCar,DBIS
 Anderson Faustino,UEM,PL
 Anderson Maciel,UFRGS,GRAPHICS
 Anderson Rocha,UNICAMP,AI
-Anderson Rocha Tavares,UFRGS,BIO
+Anderson Rocha Tavares,UFRGS,AI
 Anderson Uchoa,UFC,SE
 Andre Backes,UFU,AI
 Andre Coelho,UNIFOR,AI
@@ -112,9 +112,10 @@ Artur Ziviani,LNCC,CS
 Asla Medeiros,FGV,GRAPHICS
 Augusto Jose Venancio Neto,UFRN,NET
 Augusto Sampaio,UFPE,FORMAL
-Aura Conci,UFF,GRAPHICS
+Aura Conci,UFF,AI
 Auri Vincenzi,UFSCar,SE
 Aurora Pozo,UFPR,AI
+Avelino Zorzo,PUC-RS,CS
 Awdren Fontao,UFMS,SE
 Baldoino Fonseca,UFAL,SE
 Benjamin Bedregal,UFRN,AI
@@ -135,6 +136,7 @@ Bruno Jefferson Pessoa,UFPB,OR
 Bruno Kimura,UNIFESP,GRAPHICS
 Bruno Lopes Dalmazo,FURG,AI
 Bruno Nogueira,UFMS,AI
+Bruno Pereira dos Santos,UFBA,NET
 Bruno Petrato Bruck,UFPB,OR
 Bruno Schulze,LNCC,ARCH
 Bruno Souza,UFMA,DATA
@@ -166,7 +168,7 @@ Carlos Olarte,UFRN,FORMAL
 Carlos Silla,PUCPR,DATA
 Carmem Hara,UFPR,DBIS
 Cassio Prazeres,UFBA,NET
-Celia Ralha,UnB,ARCH
+Celia Ralha,UnB,AI
 Celina de Figueiredo,COPPE/UFRJ,THEORY
 Celio Vinicius Neves de Albuquerque,UFF,NET
 Celso Massaki Hirata,ITA,ARCH
@@ -253,7 +255,7 @@ Dorgival Guedes,UFMG,ARCH
 Douglas Guimaraes Macharet,UFMG,ROBOTICS
 Douglas Rodrigues,UFSCar,AI
 Ecivaldo de Souza Matos,UFBA,CHI
-Edison Pignaton de Freitas,UFRGS,AI
+Edison Pignaton de Freitas,UFRGS,NET
 Edleno de Moura,UFAM,DATA
 Edmundo Madeira,UNICAMP,NET
 Edmundo de Souza e Silva,COPPE/UFRJ,NET
@@ -296,10 +298,12 @@ Elizabeth Goldbarg,UFRN,OR
 Elizabeth Wanner,CEFET-MG,AI
 Ellen Barbosa,ICMC/USP,CSE
 Elmar Melcher,UFCG,GRAPHICS
+Emanuel Bezerra Rodrigues,UFC,NET
 Emanuel Felipe Duarte,UNICAMP,CHI
 Emerson Carlos Pedrino,UFSCar,CHI
 Emerson Paraiso,PUCPR,AI
 Emilio Francesquini,UFABC,AI
+Enyo Goncalves,UFC,SE
 Erickson Rangel do Nascimento,UFMG,VISION
 Erika Cota,UFRGS,SE
 Ernesto Birgin,IME/USP,OR
@@ -341,6 +345,7 @@ Felipe de Souza Marques,UFPEL,HARDWARE
 Fernanda Alencar,UFPE,ARCH
 Fernanda Baiao,UNIRIO,AI
 Fernanda Campos,UFJF,DS
+Fernanda Kastensmidt,UFRGS,HARDWARE
 Fernanda Lima,UnB,SE
 Fernanda Madeiral,UFPE,SE
 Fernando Dotti,PUC-RS,ARCH
@@ -456,14 +461,14 @@ Jo Ueyama,ICMC/USP,AI
 Joao Alcantara,UFC,FORMAL
 Joao Arthur Brunet,UFCG,SE
 Joao Bertini,FT/UNICAMP,AI
-Joao Cesar Netto,UFRGS,ROBOTICS
-Joao Comba,UFRGS,GRAPHICS
+Joao Cesar Netto,UFRGS,DBIS
+Joao Comba,UFRGS,DBIS
 Joao Eduardo Ferreira,IME/USP,GRAPHICS
 Joao Eduardo Montandon,UFMG,SE
 Joao Fabro,UTFPR,ROBOTICS
 Joao Luis Garcia Rosa,ICMC/USP,AI
 Joao Marcos de Almeida,UFRN,FORMAL
-Joao Meidanis,UNICAMP,BIO
+Joao Meidanis,UNICAMP,
 Joao Paixao,DCC/UFRJ,FORMAL
 Joao Paulo Almeida,UFES,DBIS
 Joao Paulo Gois,UFABC,GRAPHICS
@@ -648,7 +653,7 @@ Marcos Didonet Del Fabro,UFPR,DBIS
 Marcos Fagundes Caetano,UnB,NET
 Marcos Kalinowski,PUC-Rio,SE
 Marcos Lage,UFF,GRAPHICS
-Marcos Medeiros Raimundo,UNICAMP,AI
+Marcos Medeiros Raimundo,UNICAMP,DATA
 Marcos Seruffo,UFPA,CHI
 Marcos Simplicio Jr,POLI/USP,DS
 Marcos Vieira,UFMG,NET
@@ -680,7 +685,7 @@ Mariza Ferro,LNCC,ARCH
 Marjory Abreu,UFRN,AI
 Markus Endler,PUC-Rio,NET
 Marley Vellasco,PUC-Rio,AI
-Marlo Souza,UFBA,FORMAL
+Marlo Souza,UFBA,AI
 Marta Mattoso,COPPE/UFRJ,DS
 Martin Gomez Ravetti,UFMG,OR
 Martin Musicante,UFRN,DBIS
